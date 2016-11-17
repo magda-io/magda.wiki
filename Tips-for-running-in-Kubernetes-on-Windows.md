@@ -34,3 +34,9 @@ Then, in `local.yml`, use `/c/whatever` as the source path for volumes.  e.g.:
           path: /c/Users/rin035/.ivy2/
         name: ivy-cache
 ```
+
+### Auto-recompile-on-changes stops working after suspend/resume?
+
+This is caused by clock in the minikube VM getting out of sync with host's clock.  Hyper-V has a feature called "Time synchronization" but it works by slowly drifting the VM clock toward the host's clock.  So after the host is suspended for a few hours, it can take a really long time before the VM's clock matches again so that timestamp-based build triggering actually works.
+
+So, to fix this after a resume, toggle the time sync feature off and back on again.  Open the Hyper-V Manager, open the Settings for minikube, click `Integration Services` under Management, uncheck the Time Sychronization box, click Apply, re-check the Time Sychronization box, and hit Apply again.  You should see your build trigger immediately if you've already made changes.
