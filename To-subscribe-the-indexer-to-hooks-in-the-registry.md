@@ -4,7 +4,7 @@
   "name": "Test",
   "active": true,
   "url": "http://indexer/registry-hook",
-  "eventTypes": [0, 2, 3, 5, 6, 8],
+  "eventTypes": ["CreateRecord", "CreateAspectDefinition", "CreateRecordAspect", "PatchRecord", "PatchAspectDefinition", "PatchRecordAspect", "DeleteRecord", "DeleteAspectDefinition", "DeleteRecordAspect"],
   "config": {
     "aspects": ["dcat-dataset-strings", "source"],
     "optionalAspects": ["dataset-distributions"],
