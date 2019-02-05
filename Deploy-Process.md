@@ -10,3 +10,7 @@ helm upgrade magda magda-io/magda --wait --timeout 30000 --install -f config.yam
 - Once complete, check the site is running correctly - check the homepage, the search page and a dataset page
 - Check that the minions are successfully running
 - Check that Google Analytics can still see you.
+- If there was a search index upgrade, run `kubectl logs -f indexer<tab>` to wait until the indexer is finished indexing it, then remove the index version and redeploy with no hooks:
+```
+helm upgrade magda magda-io/magda --wait --timeout 30000 --install -f config.yaml --version=<version> --no-hooks
+```
