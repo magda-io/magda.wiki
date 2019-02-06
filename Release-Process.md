@@ -1,3 +1,5 @@
+0. Merge the last release branch into master
+
 1. Create a new release branch:
 ```
 git checkout master
