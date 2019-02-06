@@ -4,6 +4,7 @@
 - Ensure you're on `master`, run `git pull` and `git status` to make sure you're up to date and don't have any local changes
 - Run helm to upgrade:
 ```
+helm repo update
 helm upgrade magda magda-io/magda --wait --timeout 30000 --install -f config.yaml --version=<version>
 ```
 - While doing this, run `kubectl get pods -w` in another window to monitor progress
