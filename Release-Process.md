@@ -1,4 +1,16 @@
-0. Merge the last release branch into master
+-1. Check out a merge branch from the old release branch and align the version with new master:
+```
+git checkout release/<old release version>
+git checkout -b merge/<old release version>
+lerna publish --force-publish --skip-npm --skip-git #set the version to the new master version
+```
+And do a text editor search to update other instances of the old version
+
+0. Merge the merge branch into master
+```
+git checkout master
+git merge merge/0.0.50
+```
 
 1. Create a new release branch:
 ```
@@ -45,20 +57,6 @@ lerna publish --force-publish --skip-npm --skip-git #publish with a pre-release 
 ```
 
 Also do a search using a text editor then commit.
-
-8. Check out a merge branch from the old release branch and align the version with new master:
-```
-git checkout release/<old release version>
-git checkout -b merge/<old release version>
-lerna publish --force-publish --skip-npm --skip-git #set the version to the new master version
-```
-And do a text editor search to update other instances of the old version
-
-9. Merge the merge branch into new-master
-```
-git checkout new-master
-git merge merge/0.0.50
-```
 
 10. Put a new version at the top of the CHANGES.md file
 
