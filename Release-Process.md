@@ -3,13 +3,14 @@
 git checkout release/<old release version>
 git checkout -b merge/<old release version>
 lerna publish --force-publish --skip-npm --skip-git #set the version to the new master version
+# Commit using your git client of choice
 ```
 And do a text editor search to update other instances of the old version
 
-0. Merge the merge branch into master
+0. Merge master into the merge branch and raise a PR.
 ```
-git checkout master
-git merge merge/0.0.50
+git pull origin master
+git push
 ```
 
 1. Create a new release branch:
