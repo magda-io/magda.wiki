@@ -29,7 +29,7 @@ The new version should end in -RCx, e.g. 0.0.51-RC1
 
 3. Search for the old version in text and replace it.
 
-4. Push the release branch to github.
+4. Commit, then push the release branch to github.
 ```
 git push --set-upstream origin release/0.0.51
 ```
