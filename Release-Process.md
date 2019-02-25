@@ -42,7 +42,7 @@ git push origin vx.x.x-RCx
 
 Wait for Gitlab to build that and push it up to dockerhub. Meanwhile...
 
-6. Release the last version without `-RC` - repeat steps 1-5 but first checkout the old release branch:
+6. Release the last version without `-RC` - repeat steps 2-5 but first checkout the old release branch:
 ```
 git checkout release/<old version>
 git pull
