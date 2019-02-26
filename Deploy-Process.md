@@ -1,4 +1,4 @@
-- Check `Indices.scala` to see if there's been any index updates.
+- Check `IndexDefinition.scala` to see if there's been any index updates.
     - If there has, manually set the `search-api` index version to the old index
 - `cd` to the `config` directory of the site to be updated
 - Ensure you're on `master`, run `git pull` and `git status` to make sure you're up to date and don't have any local changes
