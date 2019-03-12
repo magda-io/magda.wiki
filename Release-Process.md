@@ -3,10 +3,8 @@
 git checkout release/<old release version>
 git checkout -b merge/<old release version>
 lerna publish --force-publish --skip-npm --skip-git #set the version to the new master version
-# Use a text editor to search for the old version and replace it wherever necessary (usually in Chart.yaml, values.yaml)
-# Commit using your git client of choice
 ```
-And do a text editor search to update other instances of the old version
+Then use a text editor to search for the old version and replace it wherever necessary (usually in Chart.yaml, values.yaml) and commit using your git client of choice
 
 0. Merge master into the merge branch and raise a PR.
 ```
