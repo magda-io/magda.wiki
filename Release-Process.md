@@ -30,7 +30,7 @@ The new version should end in -RCx, e.g. 0.0.51-RC1
 
 4. Commit, then push the release branch to github.
 ```
-git push --set-upstream origin release/0.0.51
+git push --set-upstream origin release/<YOUR VERSION HERE>
 ```
 
 5. Tag with the version and push that too.
