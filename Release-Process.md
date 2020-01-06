@@ -2,7 +2,7 @@
 ```
 git checkout release/<old release version>
 git checkout -b merge/<old release version>
-lerna publish --force-publish --skip-npm --skip-git #set the version to the new master version
+npx lerna publish --force-publish --skip-npm --skip-git #set the version to the new master version
 ```
 Then use a text editor to search for the old version and replace it wherever necessary (usually in Chart.yaml, values.yaml) and commit using your git client of choice
 
@@ -22,7 +22,7 @@ git checkout -b release/<version>
 
 2. Bump the lerna version
 ```
-lerna publish --force-publish --skip-npm --skip-git
+npx lerna publish --force-publish --skip-npm --skip-git
 ```
 The new version should end in -RCx, e.g. 0.0.51-RC1
 
@@ -53,7 +53,7 @@ git checkout master
 git fetch origin master
 git reset --hard origin/master
 git checkout -b bump-version
-lerna publish --force-publish --skip-npm --skip-git #publish with a pre-release version like 0.0.50-0
+npx lerna publish --force-publish --skip-npm --skip-git #publish with a pre-release version like 0.0.50-0
 ```
 
 Also do a search using a text editor then commit.
