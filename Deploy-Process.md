@@ -6,7 +6,7 @@
 ```
 kubectl config get-contexts # MAKE SURE YOU'RE ON THE RIGHT CONTEXT. EVERY TIME!!!!
 helm repo update
-helm upgrade magda magda-io/magda --wait --timeout 30000 --install -f config.yaml --version=<version>
+helm upgrade magda magda-io/magda --timeout 30000 --install -f config.yaml --version=<version>
 ```
 - While doing this, run `kubectl get pods -w` in another window to monitor progress
 - Once complete, check the site is running correctly - check the homepage, the search page and a dataset page
